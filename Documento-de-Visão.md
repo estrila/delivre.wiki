@@ -18,4 +18,26 @@ Apesar da disponibilidade de ferramenta digitais, os estabelecimento de Delivery
 | cujo impacto é | falta de controle das entregas, fechamento de caixa  |
 | e uma boa solução seria  | a criação de um aplicativo |
 
+#  Instrução de posição do produto
+
+| Para  | O Dono e clientes |
+| ------------- | ------------- |
+| que  | necessitam de uma ferramenta para o controle adminstração da hanbugueria |
+| o(a)  | delivry e aplicacão web  |
+| que  | faz o controle da hanbugueria |
+| diferente do  | método tradicional feito manualmente e do aplicativo Acadêmico   |
+| nosso produto | é um alternativa gratuita  |
+
+#  Descrições da parte interessada e do usuário
+
+ Resumo da parte interessada
+
+| Nome  | Descrição | Responsabilidade |
+| ------------- | ------------- | ------------- |
+| Equipe de desenvolvimento  | Estudantes  Instituto Federal Angical    |Desenvolver e Implementar o software.
+| Equipe de Gestão de Projeto sr.burgue | sr.burgue |
+
+
+
+
 
