@@ -35,7 +35,22 @@ Apesar da disponibilidade de ferramenta digitais, os estabelecimento de Delivery
 | Nome  | Descrição | Responsabilidade |
 | ------------- | ------------- | ------------- |
 | Equipe de desenvolvimento  | Estudantes  Instituto Federal Angical    |Desenvolver e Implementar o software.
-| Equipe de Gestão de Projeto sr.burgue | sr.burgue |
+| Equipe de Gestão de Projeto sr.burgue | sr.burgue |validar solução e fornecer informação sobre a hanburgueria.|
+|Clientes |são os clientes de toda região de Angical e Regiões|
+
+#  Principais necessidades da parte interessada
+
+| Necessidade  | Prioridade |Interesses|Solução atual |Solução proposta |
+| ------------- | ------------- | ------------- |------------- |
+| ver o status do pedido  | alta | não existe |visualiza os pedidos por uma tela|
+
+#  Visão geral do produto
+
+# 
+
+
+
+
 
 
 
