@@ -40,13 +40,21 @@ Apesar da disponibilidade de ferramenta digitais, os estabelecimento de Delivery
 
 #  Principais necessidades da parte interessada
 
-| Necessidade  | Prioridade |Interesses|Solução atual |Solução proposta |
-| ------------- | ------------- | ------------- |------------- |
-| ver o status do pedido  | alta | não existe |visualiza os pedidos por uma tela|
 
-#  Visão geral do produto
 
-# 
+Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
+-- | -- | -- | -- | --
+ver os status do pedido | Alta | Manter o controle diário de entrada/saída dos pedidos do clientes. | diferenti do atual | Exercer uma gerência mais eficiente dos pedidos com  o auxílio de um software.
+Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída  | Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos. | Os responsáveis receberão um SMS informando a entrada e saída do  aluno, além de uma plataforma web para acessar o histórico escolar do  estudante.
+
+# Visão geral do produto
+
+# Perspectiva do Produto
+
+
+
+
+
 
 
 
